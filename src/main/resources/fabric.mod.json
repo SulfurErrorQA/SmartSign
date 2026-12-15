@@ -1,31 +1,31 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "smartsign",
 	"version": "${version}",
-	"name": "Example Mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Smart Sign",
+	"description": "Tell everyone how your mod is backported!",
 	"authors": [
-		"Me!"
+		"SulfurErrorQA"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/SulfurErrorQA/SmartSign"
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/modid/icon.png",
+	"icon": "assets/smartsign/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+			"backport.metamodule.SmartSignMod"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json"
+		"smartsign.mixins.json"
 	],
 	"depends": {
-		"fabricloader": ">=0.20.1",
+		"fabricloader": ">=0.14.25",
 		"minecraft": "~1.16.5",
-		"java": ">=8",
+		"java": "~8",
 		"fabric": "*"
 	}
 }
