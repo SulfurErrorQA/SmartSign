@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "backport.backport.mixin",
+	"package": "backport.metamodule.mixin",
 	"compatibilityLevel": "JAVA_8",
 	"mixins": [
-		
+    "HopperMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
