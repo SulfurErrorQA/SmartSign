@@ -1,4 +1,6 @@
-# Smart Sign
+# Mapping:
+# Key = Int
+# Fork = Bool
 
 ## License
 
