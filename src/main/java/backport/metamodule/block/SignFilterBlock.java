@@ -22,13 +22,13 @@ public class SignFilterBlock extends BaseEntityBlock {
   public static final DirectionProperty FACING = BlockStateProperties.FACING;
 
   private static final VoxelShape UP_SHAPE = Block.box(0.0, 0.0, 0.0, 16.0, 1.0, 16.0);
-  private static final VoxelShape SOUTH_SHAPE = Block.box(0.0, 0.0, 0.0, 16.0, 16.0, 1.0);
-  private static final VoxelShape NORTH_SHAPE = Block.box(0.0, 0.0, 15.0, 16.0, 16.0, 16.0);
-  private static final VoxelShape EAST_SHAPE = Block.box(0.0, 0.0, 0.0, 1.0, 16.0, 16.0);
-  private static final VoxelShape WEST_SHAPE = Block.box(15.0, 0.0, 0.0, 16.0, 16.0, 16.0);
+  private static final VoxelShape SOUTH_SHAPE = Block.box(0.0, 0.0, 0.0, 16.0, 15.0, 1.0);
+  private static final VoxelShape NORTH_SHAPE = Block.box(0.0, 0.0, 15.0, 16.0, 15.0, 16.0);
+  private static final VoxelShape EAST_SHAPE = Block.box(0.0, 0.0, 0.0, 1.0, 15.0, 16.0);
+  private static final VoxelShape WEST_SHAPE = Block.box(15.0, 0.0, 0.0, 16.0, 15.0, 16.0);
 
   public SignFilterBlock() {
-    super(BlockBehaviour.Properties.of(Material.WOOL).noCollission());
+    super(BlockBehaviour.Properties.of(Material.WOOL));
     this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.UP));
   }
 
@@ -69,6 +69,6 @@ public class SignFilterBlock extends BaseEntityBlock {
 
   @Override
   public RenderShape getRenderShape(BlockState state) {
-    return RenderShape.ENTITYBLOCK_ANIMATED;
+    return RenderShape.MODEL;
   }
 }
