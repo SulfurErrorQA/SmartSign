@@ -12,8 +12,8 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.datafixers.util.Pair;
 import com.mojang.math.Vector3f;
 
-import backport.metamodule.block.SignFilterBlock;
-import backport.metamodule.block.entity.SignFilterEntity;
+import backport.metamodule.block.FilterSignBlock;
+import backport.metamodule.block.entity.FilterSignEntity;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
@@ -54,7 +54,7 @@ public class ModClient implements ClientModInitializer {
   @Override
   public void onInitializeClient() {
     ModelLoadingRegistry.INSTANCE.registerVariantProvider(rm -> (modelId, context) -> {
-      ResourceLocation blockId = Registry.BLOCK.getKey(SmartSignMod.SIGN_FILTER_BLOCK);
+      ResourceLocation blockId = Registry.BLOCK.getKey(SmartSignMod.FILTER_SIGN_BLOCK);
       if (modelId.getNamespace().equals(blockId.getNamespace()) && modelId.getPath().equals(blockId.getPath())) {
         return new UnbakedModel() {
 
@@ -78,14 +78,14 @@ public class ModClient implements ClientModInitializer {
       }
       return null;
     });
-    BlockEntityRendererRegistry.INSTANCE.register(SmartSignMod.SIGN_FILTER_ENTITY,
-        dispatcher -> new BlockEntityRenderer<SignFilterEntity>(dispatcher) {
+    BlockEntityRendererRegistry.INSTANCE.register(SmartSignMod.FILTER_SIGN_ENTITY,
+        dispatcher -> new BlockEntityRenderer<FilterSignEntity>(dispatcher) {
 
           @Override
-          public void render(SignFilterEntity entity, float deltaTick, PoseStack poseStack,
+          public void render(FilterSignEntity entity, float deltaTick, PoseStack poseStack,
               MultiBufferSource bufferSource, int light, int overlay) {
             poseStack.pushPose();
-            Direction facing = entity.getBlockState().getValue(SignFilterBlock.FACING);
+            Direction facing = entity.getBlockState().getValue(FilterSignBlock.FACING);
             poseStack.translate(0.5, 0.5, 0.5);
             if (facing == Direction.NORTH) {
               poseStack.mulPose(Vector3f.XP.rotationDegrees(-90f));
@@ -114,7 +114,7 @@ public class ModClient implements ClientModInitializer {
           .apply(MissingTextureAtlasSprite.getLocation());
       MeshBuilder builder = RendererAccess.INSTANCE.getRenderer().meshBuilder();
       QuadEmitter emitter = builder.getEmitter();
-      BlockState baseState = SmartSignMod.SIGN_FILTER_BLOCK.defaultBlockState().setValue(SignFilterBlock.FACING,
+      BlockState baseState = SmartSignMod.FILTER_SIGN_BLOCK.defaultBlockState().setValue(FilterSignBlock.FACING,
           Direction.UP);
       for (AABB box : baseState.getShape(null, BlockPos.ZERO).toAabbs()) {
         final float minX = (float) box.minX, minY = (float) box.minY, minZ = (float) box.minZ;
@@ -158,7 +158,7 @@ public class ModClient implements ClientModInitializer {
     public void emitBlockQuads(BlockAndTintGetter blockView, BlockState state, BlockPos pos,
         Supplier<Random> randomSupplier, RenderContext context) {
       build();
-      final Direction facing = state.getValue(SignFilterBlock.FACING);
+      final Direction facing = state.getValue(FilterSignBlock.FACING);
       if (facing != Direction.DOWN) {
         context.pushTransform(quad -> {
           for (int i = 0; i < 4; i++) {

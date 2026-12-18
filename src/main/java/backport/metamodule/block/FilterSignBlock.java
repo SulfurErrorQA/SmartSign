@@ -1,6 +1,6 @@
 package backport.metamodule.block;
 
-import backport.metamodule.block.entity.SignFilterEntity;
+import backport.metamodule.block.entity.FilterSignEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -19,7 +19,7 @@ import net.minecraft.world.level.material.Material;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-public class SignFilterBlock extends SignBlock {
+public class FilterSignBlock extends SignBlock {
   public static final DirectionProperty FACING = BlockStateProperties.FACING;
 
   private static final VoxelShape UP_SHAPE = Block.box(0.0, 0.0, 0.0, 16.0, 1.0, 16.0);
@@ -28,7 +28,7 @@ public class SignFilterBlock extends SignBlock {
   private static final VoxelShape EAST_SHAPE = Block.box(0.0, 0.0, 0.0, 1.0, 15.0, 16.0);
   private static final VoxelShape WEST_SHAPE = Block.box(15.0, 0.0, 0.0, 16.0, 15.0, 16.0);
 
-  public SignFilterBlock() {
+  public FilterSignBlock() {
     super(BlockBehaviour.Properties.of(Material.WOOL), WoodType.DARK_OAK);
     this.registerDefaultState(
         this.stateDefinition.any().setValue(FACING, Direction.UP).setValue(WATERLOGGED, Boolean.FALSE));
@@ -66,7 +66,7 @@ public class SignFilterBlock extends SignBlock {
 
   @Override
   public BlockEntity newBlockEntity(BlockGetter world) {
-    return new SignFilterEntity();
+    return new FilterSignEntity();
   }
 
   @Override

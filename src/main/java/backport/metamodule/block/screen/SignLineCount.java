@@ -1,4 +1,4 @@
-package backport.metamodule.block.entity;
+package backport.metamodule.block.screen;
 
 import java.util.Arrays;
 
