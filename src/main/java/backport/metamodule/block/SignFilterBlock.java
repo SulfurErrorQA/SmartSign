@@ -5,21 +5,21 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
-import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RenderShape;
-import net.minecraft.world.level.block.WallSignBlock;
+import net.minecraft.world.level.block.SignBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition.Builder;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.Material;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-public class SignFilterBlock extends WallSignBlock {
+public class SignFilterBlock extends SignBlock {
   public static final DirectionProperty FACING = BlockStateProperties.FACING;
 
   private static final VoxelShape UP_SHAPE = Block.box(0.0, 0.0, 0.0, 16.0, 1.0, 16.0);
@@ -29,8 +29,9 @@ public class SignFilterBlock extends WallSignBlock {
   private static final VoxelShape WEST_SHAPE = Block.box(15.0, 0.0, 0.0, 16.0, 15.0, 16.0);
 
   public SignFilterBlock() {
-    super(BlockBehaviour.Properties.of(Material.WOOL));
-    this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.UP));
+    super(BlockBehaviour.Properties.of(Material.WOOL), WoodType.DARK_OAK);
+    this.registerDefaultState(
+        this.stateDefinition.any().setValue(FACING, Direction.UP).setValue(WATERLOGGED, Boolean.FALSE));
   }
 
   @Override
