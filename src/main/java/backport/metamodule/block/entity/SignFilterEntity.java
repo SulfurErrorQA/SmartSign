@@ -2,13 +2,19 @@ package backport.metamodule.block.entity;
 
 import backport.metamodule.SmartSignMod;
 import net.minecraft.network.chat.Component;
-import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.world.level.block.entity.SignBlockEntity;
 
-public class SignFilterEntity extends BlockEntity {
-  private SignLineCount lineCount = SignLineCount.ZERO;
+public class SignFilterEntity extends SignBlockEntity {
+  private SignLineCount lineCount = SignLineCount.FOUR;
   private Component[] texts = lineCount.textBox.clone();
 
   public SignFilterEntity() {
-    super(SmartSignMod.SIGN_FILTER_ENTITY);
+    super();
+  }
+
+  @Override
+  public BlockEntityType<?> getType() {
+    return SmartSignMod.SIGN_FILTER_ENTITY;
   }
 }

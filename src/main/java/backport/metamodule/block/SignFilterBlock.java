@@ -36,7 +36,7 @@ public class SignFilterBlock extends SignBlock {
 
   @Override
   protected void createBlockStateDefinition(Builder<Block, BlockState> builder) {
-    builder.add(FACING);
+    builder.add(FACING, WATERLOGGED);
   }
 
   @Override

@@ -11,7 +11,6 @@ import java.util.function.Supplier;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.datafixers.util.Pair;
 import com.mojang.math.Vector3f;
-import com.mojang.realmsclient.util.task.SwitchSlotTask;
 
 import backport.metamodule.block.SignFilterBlock;
 import backport.metamodule.block.entity.SignFilterEntity;
