@@ -1,10 +1,16 @@
 package backport.metamodule.block;
 
 import backport.metamodule.block.entity.FilterSignEntity;
+import backport.metamodule.block.screen.FilterSignScreen;
+import net.minecraft.client.Minecraft;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.SignBlock;
@@ -16,6 +22,7 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.DirectionProperty;
 import net.minecraft.world.level.block.state.properties.WoodType;
 import net.minecraft.world.level.material.Material;
+import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
@@ -72,5 +79,17 @@ public class FilterSignBlock extends SignBlock {
   @Override
   public RenderShape getRenderShape(BlockState state) {
     return RenderShape.MODEL;
+  }
+
+  @Override
+  public InteractionResult use(BlockState blockState, Level level, BlockPos blockPos, Player player,
+      InteractionHand interactionHand, BlockHitResult blockHitResult) {
+    if (level.isClientSide) {
+      BlockEntity be = level.getBlockEntity(blockPos);
+      if (be instanceof FilterSignEntity) {
+        Minecraft.getInstance().setScreen(new FilterSignScreen((FilterSignEntity)be));
+      }
+    }
+    return InteractionResult.sidedSuccess(level.isClientSide);
   }
 }
