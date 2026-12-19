@@ -1,0 +1,814 @@
+!SESSION 2026-12-19 02:46:23.984 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.8.0_514
+java.vendor=Arch Linux
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -data /usr/local/share/nvim/jdtls/workspace/SmartSign
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:31.645
+!MESSAGE class org.eclipse.jdt.ls.core.internal.JavaLanguageServerPlugin is started
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.312
+!MESSAGE Main thread is waiting
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.434
+!MESSAGE >> initialize
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.602
+!MESSAGE Initializing Java Language Server 0.57.0.202006172108
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.717
+!MESSAGE Static Commands: []
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.718
+!MESSAGE Non-Static Commands: [java.edit.organizeImports, java.project.refreshDiagnostics, java.project.import, java.project.removeFromSourcePath, java.project.listSourcePaths, java.project.provideSemanticTokens, java.project.getAll, java.project.isTestFile, java.project.getClasspaths, java.project.getSemanticTokensLegend, java.project.getSettings, java.project.updateSourceAttachment, java.project.resolveSourceAttachment, java.project.addToSourcePath]
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.821
+!MESSAGE Creating the Java project jdt.ls-java-project
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:32.832
+!MESSAGE >> initialized
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:36.331
+!MESSAGE Finished creating the Java project jdt.ls-java-project
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:36.757
+!MESSAGE Importing Gradle project(s)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:36.762
+!MESSAGE No previous Gradle project at /usr/local/share/nvim/jdtls/workspace/SmartSign, it must be synchronized
+
+!ENTRY org.eclipse.buildship.core 2 1 2026-12-19 02:46:37.158
+!MESSAGE Synchronize project SmartSign failed due to an error while importing the root project.
+!STACK 0
+org.eclipse.buildship.core.internal.ImportRootProjectException: org.eclipse.buildship.core.internal.UnsupportedConfigurationException: Project SmartSign location matches workspace root /usr/local/share/nvim/jdtls/workspace/SmartSign
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.run(ImportRootProjectOperation.java:53)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild$SynchronizeOperation.runInToolingApi(DefaultGradleBuild.java:225)
+	at org.eclipse.buildship.core.internal.operation.DefaultToolingApiOperationManager$WorkspaceRunnableAdapter.run(DefaultToolingApiOperationManager.java:58)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2292)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2317)
+	at org.eclipse.buildship.core.internal.operation.DefaultToolingApiOperationManager.run(DefaultToolingApiOperationManager.java:39)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild$SynchronizeOperation.run(DefaultGradleBuild.java:192)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild.synchronize(DefaultGradleBuild.java:100)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild.synchronize(DefaultGradleBuild.java:86)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.startSynchronization(GradleProjectImporter.java:227)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.importDir(GradleProjectImporter.java:127)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.lambda$0(GradleProjectImporter.java:119)
+	at java.util.ArrayList.forEach(ArrayList.java:1259)
+	at java.util.Collections$UnmodifiableCollection.forEach(Collections.java:1082)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.importToWorkspace(GradleProjectImporter.java:119)
+	at org.eclipse.jdt.ls.core.internal.managers.ProjectsManager.importProjects(ProjectsManager.java:108)
+	at org.eclipse.jdt.ls.core.internal.managers.ProjectsManager.initializeProjects(ProjectsManager.java:98)
+	at org.eclipse.jdt.ls.core.internal.handlers.InitHandler$1.runInWorkspace(InitHandler.java:195)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:42)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.buildship.core.internal.UnsupportedConfigurationException: Project SmartSign location matches workspace root /usr/local/share/nvim/jdtls/workspace/SmartSign
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.verifyNoWorkspaceRootIsImported(ImportRootProjectOperation.java:77)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.access$100(ImportRootProjectOperation.java:39)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation$1.run(ImportRootProjectOperation.java:67)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2292)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2312)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.runInWorkspace(ImportRootProjectOperation.java:58)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.run(ImportRootProjectOperation.java:51)
+	... 19 more
+
+!ENTRY org.eclipse.buildship.core 2 1 2026-12-19 02:46:37.159
+!MESSAGE Synchronize project SmartSign failed due to an error while importing the root project.
+!STACK 0
+org.eclipse.buildship.core.internal.ImportRootProjectException: org.eclipse.buildship.core.internal.UnsupportedConfigurationException: Project SmartSign location matches workspace root /usr/local/share/nvim/jdtls/workspace/SmartSign
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.run(ImportRootProjectOperation.java:53)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild$SynchronizeOperation.runInToolingApi(DefaultGradleBuild.java:225)
+	at org.eclipse.buildship.core.internal.operation.DefaultToolingApiOperationManager$WorkspaceRunnableAdapter.run(DefaultToolingApiOperationManager.java:58)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2292)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2317)
+	at org.eclipse.buildship.core.internal.operation.DefaultToolingApiOperationManager.run(DefaultToolingApiOperationManager.java:39)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild$SynchronizeOperation.run(DefaultGradleBuild.java:192)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild.synchronize(DefaultGradleBuild.java:100)
+	at org.eclipse.buildship.core.internal.DefaultGradleBuild.synchronize(DefaultGradleBuild.java:86)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.startSynchronization(GradleProjectImporter.java:227)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.importDir(GradleProjectImporter.java:127)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.lambda$0(GradleProjectImporter.java:119)
+	at java.util.ArrayList.forEach(ArrayList.java:1259)
+	at java.util.Collections$UnmodifiableCollection.forEach(Collections.java:1082)
+	at org.eclipse.jdt.ls.core.internal.managers.GradleProjectImporter.importToWorkspace(GradleProjectImporter.java:119)
+	at org.eclipse.jdt.ls.core.internal.managers.ProjectsManager.importProjects(ProjectsManager.java:108)
+	at org.eclipse.jdt.ls.core.internal.managers.ProjectsManager.initializeProjects(ProjectsManager.java:98)
+	at org.eclipse.jdt.ls.core.internal.handlers.InitHandler$1.runInWorkspace(InitHandler.java:195)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:42)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.eclipse.buildship.core.internal.UnsupportedConfigurationException: Project SmartSign location matches workspace root /usr/local/share/nvim/jdtls/workspace/SmartSign
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.verifyNoWorkspaceRootIsImported(ImportRootProjectOperation.java:77)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.access$100(ImportRootProjectOperation.java:39)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation$1.run(ImportRootProjectOperation.java:67)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2292)
+	at org.eclipse.core.internal.resources.Workspace.run(Workspace.java:2312)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.runInWorkspace(ImportRootProjectOperation.java:58)
+	at org.eclipse.buildship.core.internal.workspace.ImportRootProjectOperation.run(ImportRootProjectOperation.java:51)
+	... 19 more
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.161
+!MESSAGE Workspace initialized in 4391ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.263
+!MESSAGE >> initialization job finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.411
+!MESSAGE >> workspace/didChangeConfiguration
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.489
+!MESSAGE >> New configuration: {java={completion={guessMethodArguments=true, enabled=true}, autobuild={enabled=true}}}
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.504
+!MESSAGE >> document/didOpen
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.803
+!MESSAGE >> build jobs finished
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.819
+!MESSAGE >> registerFeature 'workspace/didChangeWatchedFiles'
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:37.822
+!MESSAGE >> watchers registered
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:38.652
+!MESSAGE Reconciled 0. Took 4 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:38.896
+!MESSAGE >> document/didOpen
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:39.326
+!MESSAGE >> document/documentSymbol
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:39.518
+!MESSAGE Reconciled 0. Took 1 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:40.260
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:40.632
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:40.635
+!MESSAGE 1 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:40.742
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:41.139
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:41.142
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:41.146
+!MESSAGE Validated 2. Took 1226 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:41.265
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:41.863
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:42.090
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:42.561
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:42.815
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:43.512
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:44.855
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:45.520
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:46.392
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:46.901
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:47.584
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:47.903
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:47.953
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.049
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.247
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.277
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.477
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.685
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.882
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:48.904
+!MESSAGE Reconciled 0. Took 21 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:49.094
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:49.380
+!MESSAGE Reconciled 0. Took 16 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:49.395
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:49.421
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:49.822
+!MESSAGE Reconciled 0. Took 15 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.115
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.130
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.134
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.148
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.165
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.226
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.650
+!MESSAGE Reconciled 0. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 4 0 2026-12-19 02:46:50.763
+!MESSAGE Unable to read documentation
+!STACK 0
+java.util.concurrent.TimeoutException
+	at java.util.concurrent.FutureTask.get(FutureTask.java:205)
+	at com.google.common.util.concurrent.SimpleTimeLimiter.callWithTimeout(SimpleTimeLimiter.java:156)
+	at org.eclipse.jdt.ls.core.internal.handlers.CompletionResolveHandler.resolve(CompletionResolveHandler.java:157)
+	at org.eclipse.jdt.ls.core.internal.handlers.JDTLanguageServer.lambda$5(JDTLanguageServer.java:515)
+	at org.eclipse.jdt.ls.core.internal.BaseJDTLanguageServer.lambda$0(BaseJDTLanguageServer.java:74)
+	at java.util.concurrent.CompletableFuture.uniApply(CompletableFuture.java:616)
+	at java.util.concurrent.CompletableFuture$UniApply.tryFire(CompletableFuture.java:591)
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:456)
+	at java.lang.Thread.run(Thread.java:750)
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.786
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.803
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.810
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:50.836
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:51.231
+!MESSAGE Reconciled 0. Took 3 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:51.720
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:51.720
+!MESSAGE 1 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:51.975
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:51.978
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:46:51.982
+!MESSAGE Validated 2. Took 344 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:02.648
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:10.580
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:11.282
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:12.318
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:12.552
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:12.744
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:13.193
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:13.343
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:13.491
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:13.639
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:13.791
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:13.941
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:14.090
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:14.240
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:14.679
+!MESSAGE Reconciled 0. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:14.845
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.053
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.313
+!MESSAGE Reconciled 0. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.827
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.827
+!MESSAGE 2 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.989
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.992
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:15.994
+!MESSAGE Validated 2. Took 278 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:20.357
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:20.369
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:20.775
+!MESSAGE Reconciled 0. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:20.886
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:20.908
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:20.945
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.094
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.308
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.559
+!MESSAGE Reconciled 0. Took 8 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.577
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.593
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.609
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.786
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:21.831
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.043
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.245
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.300
+!MESSAGE Reconciled 0. Took 11 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.467
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.686
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.850
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.853
+!MESSAGE 2 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:22.964
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:23.030
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:23.030
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:23.034
+!MESSAGE Validated 2. Took 280 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:23.270
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:23.765
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:24.101
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:24.135
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:24.340
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:24.595
+!MESSAGE Reconciled 0. Took 5 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.061
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.063
+!MESSAGE 2 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.130
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.194
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.194
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.198
+!MESSAGE Validated 2. Took 201 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.208
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.327
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.383
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.467
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.495
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.565
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.618
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.830
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:25.858
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.075
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.277
+!MESSAGE Reconciled 0. Took 9 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.301
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.332
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.443
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.485
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:26.531
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.072
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.082
+!MESSAGE Reconciled 0. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.090
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.100
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.122
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.128
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.267
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.562
+!MESSAGE Reconciled 0. Took 12 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.577
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.594
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.625
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.785
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:27.996
+!MESSAGE Reconciled 0. Took 7 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:28.516
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:28.516
+!MESSAGE 2 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:28.687
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:28.689
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:28.694
+!MESSAGE Validated 2. Took 291 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:31.665
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:31.780
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:31.995
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:32.115
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:32.266
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:32.416
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:32.520
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:32.878
+!MESSAGE Reconciled 0. Took 4 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.109
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.123
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.188
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.252
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.322
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.518
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.526
+!MESSAGE Reconciled 0. Took 10 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.688
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:33.894
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:34.101
+!MESSAGE Reconciled 0. Took 5 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:34.564
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:34.564
+!MESSAGE 1 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:34.681
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:34.684
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:34.687
+!MESSAGE Validated 2. Took 183 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.040
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.173
+!MESSAGE >> document/resolveCompletionItem
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.907
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.909
+!MESSAGE Reconciled 0. Took 4 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.910
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.918
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.927
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.982
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:35.997
+!MESSAGE >> document/completion
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.017
+!MESSAGE Completion request completed
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.195
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.399
+!MESSAGE Reconciled 0. Took 10 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.867
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.867
+!MESSAGE 2 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.975
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.975
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:36.978
+!MESSAGE Validated 2. Took 177 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:38.719
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:38.949
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:39.005
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:39.016
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:39.168
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:39.417
+!MESSAGE Reconciled 0. Took 4 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:39.875
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:39.878
+!MESSAGE 1 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.189
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.190
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.193
+!MESSAGE Validated 2. Took 374 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.279
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.530
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.674
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.813
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:40.943
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:41.232
+!MESSAGE Reconciled 0. Took 4 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:41.464
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:41.613
+!MESSAGE >> document/didChange
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:41.675
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.077
+!MESSAGE Reconciled 0. Took 8 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.254
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.672
+!MESSAGE begin problem for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.672
+!MESSAGE 1 problems reported for /FilterSignScreen.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.785
+!MESSAGE begin problem for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.786
+!MESSAGE 1 problems reported for /FilterSignBlock.java
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.789
+!MESSAGE Validated 2. Took 311 ms
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:42.892
+!MESSAGE >> document/documentSymbol
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:43.016
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:44.167
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:46.493
+!MESSAGE >> document/willSaveWaitUntil
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:46.561
+!MESSAGE >> document/didSave
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:46.799
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:48.346
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:49.467
+!MESSAGE >> document/documentHighlight
+
+!ENTRY org.eclipse.jdt.ls.core 1 0 2026-12-19 02:47:49.798
+!MESSAGE >> shutdown

@@ -29,7 +29,7 @@ public class FilterSignScreen extends Screen {
     this.sign.setEditable(false);
 
     final int contentWidth = Math.min(240, this.width - 40);
-    final int startY = (this.width - contentWidth) / 2;
+    final int startY = (this.height - this.lineCount.getCount() * 12) / 2;
 
     for (int i = 0; i < this.lineCount.getCount(); ++i) {
       this.lineBoxes[i] = new EditBox(this.font, startY, startY + i * 12, contentWidth, 12, new TranslatableComponent("sign.edit"));
