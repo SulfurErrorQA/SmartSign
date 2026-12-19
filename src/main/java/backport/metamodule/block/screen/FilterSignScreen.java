@@ -32,7 +32,7 @@ public class FilterSignScreen extends Screen {
     final int startY = (this.height - this.lineCount.getCount() * 12) / 2;
 
     for (int i = 0; i < this.lineCount.getCount(); ++i) {
-      this.lineBoxes[i] = new EditBox(this.font, startY, startY + i * 12, contentWidth, 12, new TranslatableComponent("sign.edit"));
+      this.lineBoxes[i] = new EditBox(this.font, (this.width - contentWidth) / 2, startY + i * 12, contentWidth, 12, new TranslatableComponent("sign.edit"));
       this.lineBoxes[i].setBordered(false);
       this.lineBoxes[i].setTextColor(0xFFFFFF);
       this.lineBoxes[i].setMaxLength(90);
