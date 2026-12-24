@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "backport.metamodule.mixin",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+    "WoodTypeInvoker"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
